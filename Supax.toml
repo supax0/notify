@@ -1,0 +1,16 @@
+[package]
+name = "notify"
+version = "0.1.2"
+description = "File system change notification"
+license = "MIT"
+repository = "https://github.com/supax0/notify"
+
+[package.names]
+ar = "مراقبة_الملفات"
+
+[dependencies]
+fnv = "0.1.2"
+walkdir = "0.1.2"
+
+[lib]
+path = "src/notify.sn"

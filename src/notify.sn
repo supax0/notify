@@ -1,0 +1,3 @@
+// The root file of the notify package: the Arabic spellings of its modules.
+
+module watch { ar: مراقبة };
