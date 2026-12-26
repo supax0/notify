@@ -5,18 +5,17 @@
 // once each, and the next check is empty again. Waiting with no time left
 // returns an empty list. When the whole tree is removed every path is
 // reported removed, and watching a missing path fails.
-import std.debug.assert;
-import std.process.panic;
+import std.panicking;
 import notify.watch;
 import std.fs.write_file;
 import std.fs.mutation;
-import std.fs.path;
-import std.text.compare;
+import std.path;
+import std.str.traits;
 import std.env.environment;
-import std.hash.random_state;
-import std.hash.hasher;
-import std.text.number;
-from std.text.transform import concat;
+import std.hash.random;
+import std.hash;
+import std.string.number;
+from std.slice.join import concat;
 
 def has_change(changes: &vector file_change, kind: file_change_kind, path: &string): bool {
     let i: mutable uint = 0;
